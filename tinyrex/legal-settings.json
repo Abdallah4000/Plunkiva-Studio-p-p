@@ -1,0 +1,23 @@
+{
+    "gameName": "Tiny Rex: Dino Town",
+    "studioName": "Plunkiva Studio",
+    "contactEmail": "plunkivastudio@gmail.com",
+    "lastUpdated": "12 December 2026",
+    "minimumAge": 13,
+    "savesOnDeviceOnly": true,
+    "showsAds": true,
+    "adNetwork": "Google AdMob",
+    "adPolicyUrl": "https://policies.google.com/technologies/partner-sites",
+    "asksAdConsent": true,
+    "consentMenuPath": "Settings → Privacy choices (ads)",
+    "noAdsPurchase": true,
+    "inAppPurchases": true,
+    "store": "Google Play",
+    "restorePurchases": true,
+    "restoreMenuPath": "Settings → Restore purchases",
+    "virtualItems": "coins, gems, eggs, boosts and dino clothes",
+    "otherServices": "",
+    "privacyUrl": "",
+    "termsUrl": "",
+    "accentColor": "#4FA53A"
+}
