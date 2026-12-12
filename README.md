@@ -1,7 +1,11 @@
 # Plunkiva Studio: privacy policies and terms of service
 
 One static site for every Plunkiva Studio game, hosted on **Cloudflare Pages** from this repo (every push to `main`
-publishes it). Contact for all games: plunkivastudio@gmail.com.
+publishes it) at **https://plunkiva-studio-p-p.pages.dev**. Contact for all games: plunkivastudio@gmail.com.
+
+| Game | Privacy Policy | Terms of Service |
+|---|---|---|
+| Tiny Rex: Dino Town | https://plunkiva-studio-p-p.pages.dev/tinyrex/privacy-policy/ | https://plunkiva-studio-p-p.pages.dev/tinyrex/terms-of-service/ |
 
 | Path | Page |
 |---|---|

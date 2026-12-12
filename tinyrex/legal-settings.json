@@ -17,7 +17,7 @@
     "restoreMenuPath": "Settings → Restore purchases",
     "virtualItems": "coins, gems, eggs, boosts and dino clothes",
     "otherServices": "",
-    "privacyUrl": "",
-    "termsUrl": "",
+    "privacyUrl": "https://plunkiva-studio-p-p.pages.dev/tinyrex/privacy-policy/",
+    "termsUrl": "https://plunkiva-studio-p-p.pages.dev/tinyrex/terms-of-service/",
     "accentColor": "#4FA53A"
 }
