@@ -1,0 +1,23 @@
+{
+    "gameName": "Downtown Cats",
+    "studioName": "Plunkiva Studio",
+    "contactEmail": "plunkivastudio@gmail.com",
+    "lastUpdated": "13 December 2026",
+    "minimumAge": 13,
+    "savesOnDeviceOnly": true,
+    "showsAds": true,
+    "adNetwork": "Google AdMob",
+    "adPolicyUrl": "https://policies.google.com/technologies/partner-sites",
+    "asksAdConsent": true,
+    "consentMenuPath": "Settings → Privacy choices (ads)",
+    "noAdsPurchase": true,
+    "inAppPurchases": true,
+    "store": "Google Play",
+    "restorePurchases": true,
+    "restoreMenuPath": "Settings → Restore purchases",
+    "virtualItems": "coins, gems and boosts",
+    "otherServices": "",
+    "privacyUrl": "https://plunkiva-studio-p-p.pages.dev/downtowncats/privacy-policy/",
+    "termsUrl": "https://plunkiva-studio-p-p.pages.dev/downtowncats/terms-of-service/",
+    "accentColor": "#4FA53A"
+}
